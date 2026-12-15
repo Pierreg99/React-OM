@@ -1,0 +1,2 @@
+# Wave 01 evidence
+Ten synchronous contract checks were executed successfully in a JavaScript isolate before commit. This is not a Node runtime or browser test. The additional microtask/root regression is supplied for Node CI and not yet executed at authoring time. Real browser, native Android/iOS, package release, CI outcome: NOT_RUN at authoring. No React compatibility claim. Review the exact PR head CI before acceptance.

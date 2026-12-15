@@ -1,0 +1,14 @@
+{
+  "name": "react-om-experimental",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/runtime.test.mjs"
+  },
+  "exports": {
+    ".": "./src/core.mjs",
+    "./dom": "./src/dom.mjs",
+    "./native-plan": "./src/native-plan.mjs"
+  }
+}
