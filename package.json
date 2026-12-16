@@ -1,14 +1,22 @@
 {
   "name": "react-om-experimental",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "scripts": {
     "test": "node --test tests/runtime.test.mjs"
   },
   "exports": {
-    ".": "./src/core.mjs",
+    ".": {
+      "types": "./src/core.d.mts",
+      "import": "./src/core.mjs"
+    },
     "./dom": "./src/dom.mjs",
-    "./native-plan": "./src/native-plan.mjs"
+    "./native-plan": "./src/native-plan.mjs",
+    "./jsx-runtime": "./src/jsx-runtime.mjs"
+  },
+  "types": "./src/core.d.mts",
+  "bin": {
+    "om-ui": "./bin/om-ui.mjs"
   }
 }
